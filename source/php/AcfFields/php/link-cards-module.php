@@ -22,6 +22,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'id' => '',
             ),
             'choices' => array(
+                1 => __('1 column', 'modularity-link-cards'),
                 2 => __('2 columns', 'modularity-link-cards'),
                 3 => __('3 columns', 'modularity-link-cards'),
                 4 => __('4 columns', 'modularity-link-cards'),

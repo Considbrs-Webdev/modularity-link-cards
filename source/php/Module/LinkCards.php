@@ -120,6 +120,7 @@ class LinkCards extends \Modularity\Module
     private function gridClasses(): array
     {
         return [
+            '1' => 'o-grid--full',
             '2' => 'o-grid--half',
             '3' => 'o-grid--third',
             '4' => 'o-grid--quarter',

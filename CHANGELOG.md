@@ -3,6 +3,12 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project uses [semantic versions](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- A choice of one column, so cards can stack in a narrow layout.
+
 ## [1.0.0] - 2026-10-22
 
 ### Added

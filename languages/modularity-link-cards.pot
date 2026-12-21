@@ -90,7 +90,7 @@ msgid "No colors available"
 msgstr ""
 
 #: source/php/AcfFields/ColorThemeField.php:192
-#: source/php/AcfFields/php/link-cards-module.php:141
+#: source/php/AcfFields/php/link-cards-module.php:142
 msgid "Color Theme"
 msgstr ""
 
@@ -115,50 +115,54 @@ msgid "Number of columns in the grid."
 msgstr ""
 
 #: source/php/AcfFields/php/link-cards-module.php:25
-msgid "2 columns"
+msgid "1 column"
 msgstr ""
 
 #: source/php/AcfFields/php/link-cards-module.php:26
-msgid "3 columns"
+msgid "2 columns"
 msgstr ""
 
 #: source/php/AcfFields/php/link-cards-module.php:27
+msgid "3 columns"
+msgstr ""
+
+#: source/php/AcfFields/php/link-cards-module.php:28
 msgid "4 columns"
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:41
+#: source/php/AcfFields/php/link-cards-module.php:42
 msgid "Cards"
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:45
+#: source/php/AcfFields/php/link-cards-module.php:46
 msgid "Add link cards to display."
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:58
+#: source/php/AcfFields/php/link-cards-module.php:59
 msgid "Add Card"
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:63
+#: source/php/AcfFields/php/link-cards-module.php:64
 msgid "Title"
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:84
+#: source/php/AcfFields/php/link-cards-module.php:85
 msgid "Description"
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:105
+#: source/php/AcfFields/php/link-cards-module.php:106
 msgid "Link"
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:123
+#: source/php/AcfFields/php/link-cards-module.php:124
 msgid "Icon"
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:127
+#: source/php/AcfFields/php/link-cards-module.php:128
 msgid "Select an icon for the card."
 msgstr ""
 
-#: source/php/AcfFields/php/link-cards-module.php:145
+#: source/php/AcfFields/php/link-cards-module.php:146
 msgid "Choose a predefined theme or set custom background and icon colors."
 msgstr ""
 

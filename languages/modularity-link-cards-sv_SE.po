@@ -52,51 +52,55 @@ msgid "Number of columns in the grid."
 msgstr "Antal kolumner"
 
 #: source/php/AcfFields/php/link-cards-module.php:25
+msgid "1 column"
+msgstr "1 kolumn"
+
+#: source/php/AcfFields/php/link-cards-module.php:26
 msgid "2 columns"
 msgstr "2 kolumner"
 
-#: source/php/AcfFields/php/link-cards-module.php:26
+#: source/php/AcfFields/php/link-cards-module.php:27
 msgid "3 columns"
 msgstr "3 kolumner"
 
-#: source/php/AcfFields/php/link-cards-module.php:27
+#: source/php/AcfFields/php/link-cards-module.php:28
 msgid "4 columns"
 msgstr "4 kolumner"
 
-#: source/php/AcfFields/php/link-cards-module.php:41
+#: source/php/AcfFields/php/link-cards-module.php:42
 msgid "Cards"
 msgstr "Kort"
 
-#: source/php/AcfFields/php/link-cards-module.php:45
+#: source/php/AcfFields/php/link-cards-module.php:46
 msgid "Add link cards to display."
 msgstr "Lägg till länkkort"
 
-#: source/php/AcfFields/php/link-cards-module.php:58
+#: source/php/AcfFields/php/link-cards-module.php:59
 msgid "Add Card"
 msgstr "Lägg till kort"
 
-#: source/php/AcfFields/php/link-cards-module.php:63
+#: source/php/AcfFields/php/link-cards-module.php:64
 msgid "Title"
 msgstr "Titel"
 
-#: source/php/AcfFields/php/link-cards-module.php:84
+#: source/php/AcfFields/php/link-cards-module.php:85
 msgid "Description"
 msgstr "Text"
 
-#: source/php/AcfFields/php/link-cards-module.php:105
+#: source/php/AcfFields/php/link-cards-module.php:106
 msgid "Link"
 msgstr "Länk"
 
-#: source/php/AcfFields/php/link-cards-module.php:123
+#: source/php/AcfFields/php/link-cards-module.php:124
 msgid "Icon"
 msgstr "Ikon"
 
-#: source/php/AcfFields/php/link-cards-module.php:127
+#: source/php/AcfFields/php/link-cards-module.php:128
 msgid "Select an icon for the card."
 msgstr "Välj en ikon till kortet"
 
 #: source/php/AcfFields/ColorThemeField.php:192
-#: source/php/AcfFields/php/link-cards-module.php:141
+#: source/php/AcfFields/php/link-cards-module.php:142
 msgid "Color Theme"
 msgstr "Färgtema"
 
@@ -162,6 +166,6 @@ msgstr "Färggrupp"
 msgid "Custom Colors"
 msgstr "Anpassade färger"
 
-#: source/php/AcfFields/php/link-cards-module.php:145
+#: source/php/AcfFields/php/link-cards-module.php:146
 msgid "Choose a predefined theme or set custom background and icon colors."
 msgstr "Välj ett fördefinierat tema eller ställ in egna bakgrunds- och ikonfärger."
