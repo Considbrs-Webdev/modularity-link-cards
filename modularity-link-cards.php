@@ -4,7 +4,7 @@
  * Plugin Name:       Modularity LinkCards
  * Plugin URI:        https://github.com/Considbrs-Webdev/modularity-link-cards
  * Description:       A grid of clickable link cards with icons.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author:            Consid Borås AB
  * Author URI:        https://github.com/Considbrs-Webdev
  * License:           MIT

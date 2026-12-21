@@ -2,7 +2,7 @@
 # This file is distributed under the MIT.
 msgid ""
 msgstr ""
-"Project-Id-Version: Modularity LinkCards 1.0.0\n"
+"Project-Id-Version: Modularity LinkCards 1.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/Considbrs-Webdev/modularity-link-cards/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
